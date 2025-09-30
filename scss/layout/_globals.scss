@@ -1,3 +1,6 @@
+@import url("https://fonts.googleapis.com/css?family=Source+Sans+3:200,300,400,500,600,700,800,900,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic&display=swap");
+@import url("https://fonts.googleapis.com/css?family=Cormorant:300,400,500,600,700,300italic,italic,500italic,600italic,700italic&display=swap");
+
 html {
 	opacity: 0;
 	transition: opacity 0.8s;
@@ -24,7 +27,7 @@ main {
 }
 
 [class*="__container"] {
-	max-inline-size: 92rem; /* 1472/16 */
+	max-inline-size: var(--max-size);
 	margin-inline: auto;
 	padding-inline: 1rem; /* 16/16 */
 }

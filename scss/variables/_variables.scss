@@ -1,14 +1,31 @@
 :root {
 	/* fonts */
-	--font-family-primary: "Montserrat", sans-serif;
-	--second-font-family: "Open Sans", sans-serif;
+	--font-family-primary: "Source Sans 3", sans-serif;
+	--second-font-family: "Cormorant", sans-serif;
 
 	/* colors */
 	--color-white: #fff;
+	--color-white-90: #eaeaee;
+	--color-white-80: #ffffffe6;
 	--color-black: #000;
+	--color-black-80: #212529;
+	--color-grey-60: #525a5f;
+	--color-grey-50: #617881;
+	--color-grey-40: #85888c;
+	--color-grey-20: #cacacc;
+	--color-grey-19: #caccce;
+	--color-grey-15: #ced4da;
+	--color-grey-10: #e9ecef;
+	--color-pink-40: #d09b92;
+	--color-blue-80: #16495d;
+	--color-blue-70: #2668b440;
+	--color-blue-40: #93b4da;
+	--color-blue-20: #aec2c6;
 
+	--border-color-black-20: #0000002d;
+	--border-color-black-10: #00000020;
 
 	--font-small: 14px;
 
-	--max-size: 1440px;
+	--max-size: 92rem; /* 1472/16 */
 }

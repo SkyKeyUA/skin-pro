@@ -1,0 +1,63 @@
+.header {
+	&__container {
+		position: relative;
+		padding-block: 0.625rem; /* 10/16 */
+		min-block-size: 7.75rem; /* 124/16 */
+		display: grid;
+		align-items: center;
+		border-block-end: 0.125rem solid var(--color-grey-20);
+		grid-template-columns: 1fr auto;
+		column-gap: 1rem; /* 16/16 */
+		@media (max-width: 767.98px) {
+			background: url("../../img/hero.jpg") 0 0 / cover;
+		}
+		&--input {
+			@media (min-width: 767.98px) {
+				grid-template-columns: repeat(3, 1fr);
+			}
+		}
+	}
+	// .header__search
+
+	&__search {
+		display: flex;
+		align-items: center;
+		inline-size: 100%;
+		@media (max-width: 767.98px) {
+			display: none;
+		}
+	}
+
+	// .header__icon
+
+	&__icon {
+		padding: 0.375rem 0.75rem;
+		background-color: var(--color-grey-10);
+		border: 0.0625rem solid var(--color-grey-15);
+		border-radius: 0.375rem;
+		line-height: 1.5;
+	}
+
+	// .header__input
+
+	&__input {
+		line-height: 1.5;
+		padding: 0.375rem 0.75rem;
+		background-color: var(--color-white);
+		border: 0.0625rem solid var(--color-grey-15);
+		border-end-end-radius: 0.375rem;
+		border-start-end-radius: 0.375rem;
+		inline-size: 100%;
+	}
+	&__home {
+		i {
+			&:before {
+				color: var(--color-blue-80);
+				font-size: 1.3125rem; /* 21/16 */
+			}
+		}
+		@media (min-width: 767.98px) {
+			display: none;
+		}
+	}
+}
