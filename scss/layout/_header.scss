@@ -9,7 +9,7 @@
 		grid-template-columns: 1fr auto;
 		column-gap: 1rem; /* 16/16 */
 		@media (max-width: 767.98px) {
-			background: url("../../img/hero.jpg") 0 0 / cover;
+			background: url("../img/hero.jpg") 0 0 / cover;
 		}
 		&--input {
 			@media (min-width: 767.98px) {

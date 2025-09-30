@@ -135,7 +135,7 @@ input:focus {
 }
 @media (min-width: 767.98px) {
   .search-hero__container {
-    background: url("../../img/hero.jpg");
+    background: url("../img/hero.jpg");
   }
 }
 .search-hero__pipette {
@@ -460,7 +460,7 @@ input:focus {
 }
 @media (min-width: 767.98px) {
   .about-hero__container {
-    background: url("../../img/hero.jpg");
+    background: url("../img/hero.jpg");
   }
 }
 .about-hero__container p:not(:last-child) {
@@ -845,7 +845,7 @@ main {
 }
 @media (max-width: 767.98px) {
   .header__container {
-    background: url("../../img/hero.jpg") 0 0/cover;
+    background: url("../img/hero.jpg") 0 0/cover;
   }
 }
 @media (min-width: 767.98px) {
