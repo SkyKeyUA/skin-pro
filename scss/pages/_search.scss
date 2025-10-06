@@ -1,5 +1,8 @@
 .search-hero {
 	min-block-size: calc(100svh - 124px);
+	@media (min-width: 767.98px) {
+		background: url("../img/hero.jpg");
+	}
 	// .search-hero__container
 
 	&__container {
@@ -8,9 +11,6 @@
 		padding-block: 4.625rem 8rem;
 		display: flex;
 		justify-content: flex-end;
-		@media (min-width: 767.98px) {
-			background: url("../img/hero.jpg");
-		}
 	}
 
 	// .search-hero__pipette

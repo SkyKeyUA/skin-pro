@@ -16,12 +16,3 @@ function documentActions(e) {
     ? html.classList.remove('menu-open')
     : null;
 }
-if (767 >= window.innerWidth) {
-  const footerContainer = document.querySelector('.footer__container');
-  const headerActions = document.querySelector('.header__actions');
-  const headerMenu = document.querySelector('.header__menu');
-  if (footerContainer) {
-    headerMenu && footerContainer.insertAdjacentElement('afterbegin', headerMenu);
-    headerActions && footerContainer.insertAdjacentElement('afterbegin', headerActions);
-  }
-}

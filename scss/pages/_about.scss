@@ -1,14 +1,14 @@
 .about-hero {
 	min-block-size: calc(100svh - 124px);
+	@media (min-width: 767.98px) {
+		background: url("../img/hero.jpg");
+	}
 	// .about-hero__container
 
 	&__container {
 		min-block-size: calc(100svh - 124px);
 		padding-block: 1rem 8rem;
 		line-height: 1.5;
-		@media (min-width: 767.98px) {
-			background: url("../img/hero.jpg");
-		}
 		p:not(:last-child) {
 			margin-block-end: 1rem; /* 16/16 */
 		}
