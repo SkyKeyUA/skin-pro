@@ -15,4 +15,18 @@ function documentActions(e) {
   targetElement.closest('.menu__link') && html.classList.contains('menu-open')
     ? html.classList.remove('menu-open')
     : null;
+  if (targetElement.closest('.product-content__tabs button')) {
+    const clickedBtn = targetElement.closest('.product-content__tabs button');
+    const buttonList = Array.from(document.querySelectorAll('.product-content__tabs button'));
+    const tabList = Array.from(document.querySelectorAll('.tab-content__block'));
+    if (buttonList && buttonList.length && tabList && tabList.length) {
+      buttonList.forEach((button) => button.classList.remove('active'));
+      tabList.forEach((tab) => tab.classList.remove('active'));
+      const index = buttonList.indexOf(clickedBtn);
+      clickedBtn.classList.add('active');
+      if (index > -1 && tabList[index]) {
+        tabList[index].classList.add('active');
+      }
+    }
+  }
 }
