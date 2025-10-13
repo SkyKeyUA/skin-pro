@@ -101,15 +101,74 @@
 		button {
 			padding: 0.5rem 1rem; /* 8/16 */
 			border-block-end: 0.1875rem solid transparent;
+			@media (max-width: 479.98px) {
+				font-size: clamp(0.75rem, 2.5vw + 0.25rem, 1rem);
+			}
 		}
 		button.active {
 			border-block-end: 0.1875rem solid var(--color-pink-40);
 			color: var(--color-pink-40);
 		}
 	}
+
+	&__accordion {
+		button {
+			background-color: var(--color-black-90);
+			border-bottom: 0.0625rem solid var(--color-blue-20);
+			padding-inline-start: 3.125rem; /* 50/16 */
+			&:focus {
+				box-shadow: inherit;
+			}
+			&::after {
+				position: absolute;
+				inset-block-start: 50%;
+				transform: translateY(-50%);
+				inset-inline-start: 1.25rem; /* 20/16 */
+			}
+			&:not(.collapsed) {
+				color: inherit;
+				background-color: var(--color-black-90);
+				box-shadow: inherit;
+				&::after {
+					transform: translateY(-50%) rotate(-180deg);
+				}
+			}
+		}
+		ul:not(:last-child) {
+			margin-block-end: 1rem; /* 16/16 */
+		}
+		li {
+			position: relative;
+			padding-inline-start: 2rem; /* 32/16 */
+			line-height: 1.5;
+			&::before {
+				content: "";
+				position: absolute;
+				width: 0.3125rem; /* 5/16 */
+				height: 0.3125rem; /* 5/16 */
+				inset-block-start: 0.5625rem; /* 9/16 */
+				inset-inline-start: 1rem; /* 16/16 */
+				background-color: var(--color-black);
+				border-radius: 50%;
+			}
+		}
+		h3 {
+			font-family: var(--second-font-family);
+			font-size: 1.75rem; /* 28/16 */
+		}
+		a {
+			overflow-wrap: anywhere;
+			color: var(--color-blue-80);
+			transition: color 0.3s;
+			&:hover {
+				color: var(--color-pink-40);
+			}
+		}
+	}
 }
 .tab-content {
 	overflow: hidden;
+	margin-block-end: 1.25rem; /* 20/16 */
 	// .tab-content__block
 
 	&__block {

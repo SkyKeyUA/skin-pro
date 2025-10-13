@@ -100,6 +100,7 @@ input:focus {
   --color-white-90: #eaeaee;
   --color-white-80: #ffffffe6;
   --color-black: #000;
+  --color-black-90: #00000008;
   --color-black-80: #212529;
   --color-grey-60: #525a5f;
   --color-grey-50: #617881;
@@ -596,14 +597,83 @@ input:focus {
   -webkit-border-after: 0.1875rem solid transparent;
           border-block-end: 0.1875rem solid transparent;
 }
+@media (max-width: 479.98px) {
+  .product-content__tabs button {
+    font-size: clamp(0.75rem, 2.5vw + 0.25rem, 1rem);
+  }
+}
 .product-content__tabs button.active {
   -webkit-border-after: 0.1875rem solid var(--color-pink-40);
           border-block-end: 0.1875rem solid var(--color-pink-40);
   color: var(--color-pink-40);
 }
+.product-content__accordion button {
+  background-color: var(--color-black-90);
+  border-bottom: 0.0625rem solid var(--color-blue-20);
+  -webkit-padding-start: 3.125rem;
+          padding-inline-start: 3.125rem; /* 50/16 */
+}
+.product-content__accordion button:focus {
+  -webkit-box-shadow: inherit;
+          box-shadow: inherit;
+}
+.product-content__accordion button::after {
+  position: absolute;
+  inset-block-start: 50%;
+  -webkit-transform: translateY(-50%);
+      -ms-transform: translateY(-50%);
+          transform: translateY(-50%);
+  inset-inline-start: 1.25rem; /* 20/16 */
+}
+.product-content__accordion button:not(.collapsed) {
+  color: inherit;
+  background-color: var(--color-black-90);
+  -webkit-box-shadow: inherit;
+          box-shadow: inherit;
+}
+.product-content__accordion button:not(.collapsed)::after {
+  -webkit-transform: translateY(-50%) rotate(-180deg);
+      -ms-transform: translateY(-50%) rotate(-180deg);
+          transform: translateY(-50%) rotate(-180deg);
+}
+.product-content__accordion ul:not(:last-child) {
+  -webkit-margin-after: 1rem;
+          margin-block-end: 1rem; /* 16/16 */
+}
+.product-content__accordion li {
+  position: relative;
+  -webkit-padding-start: 2rem;
+          padding-inline-start: 2rem; /* 32/16 */
+  line-height: 1.5;
+}
+.product-content__accordion li::before {
+  content: "";
+  position: absolute;
+  width: 0.3125rem; /* 5/16 */
+  height: 0.3125rem; /* 5/16 */
+  inset-block-start: 0.5625rem; /* 9/16 */
+  inset-inline-start: 1rem; /* 16/16 */
+  background-color: var(--color-black);
+  border-radius: 50%;
+}
+.product-content__accordion h3 {
+  font-family: var(--second-font-family);
+  font-size: 1.75rem; /* 28/16 */
+}
+.product-content__accordion a {
+  overflow-wrap: anywhere;
+  color: var(--color-blue-80);
+  -webkit-transition: color 0.3s;
+  transition: color 0.3s;
+}
+.product-content__accordion a:hover {
+  color: var(--color-pink-40);
+}
 
 .tab-content {
   overflow: hidden;
+  -webkit-margin-after: 1.25rem;
+          margin-block-end: 1.25rem; /* 20/16 */
 }
 .tab-content__block {
   line-height: 1.5;
@@ -643,6 +713,49 @@ input:focus {
   -webkit-transform: translate(0);
       -ms-transform: translate(0);
           transform: translate(0);
+}
+
+.login {
+  padding-block: 3rem 8rem;
+}
+.login h1 {
+  font-family: var(--second-font-family);
+  font-size: 22pt;
+  text-transform: uppercase;
+  line-height: 1.5;
+}
+.login form {
+  max-inline-size: 25rem; /* 400/16 */
+  margin-inline: auto;
+  -webkit-margin-after: 2rem;
+          margin-block-end: 2rem; /* 32/16 */
+}
+.login button.btn {
+  background-color: var(--color-pink-40);
+  border: var(--color-pink-40);
+  color: var(--color-white);
+  text-transform: uppercase;
+}
+.login__password, .login__email {
+  -webkit-margin-after: 1rem;
+          margin-block-end: 1rem; /* 16/16 */
+}
+.login__text {
+  text-align: center;
+  line-height: 1.5;
+}
+.login__text p {
+  -webkit-margin-after: 0;
+          margin-block-end: 0;
+}
+.login__text a {
+  text-transform: uppercase;
+  color: var(--color-blue-80);
+  -webkit-transition: color 0.3s;
+  transition: color 0.3s;
+}
+.login__text a:hover {
+  color: var(--color-pink-40);
 }
 
 [class*="--cover"] img,
@@ -954,10 +1067,18 @@ main {
   margin-inline: auto;
   padding-inline: 1rem; /* 16/16 */
 }
+@media (max-width: 479.98px) {
+  [class*=__container] {
+    padding-inline: 0.75rem; /* 12/16 */
+  }
+}
 
 .header {
   -webkit-border-after: 0.125rem solid var(--color-grey-20);
           border-block-end: 0.125rem solid var(--color-grey-20);
+}
+.header--bg {
+  background: url("../img/hero.jpg") 0 0/cover;
 }
 .header__container {
   position: relative;

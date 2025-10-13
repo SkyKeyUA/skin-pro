@@ -1,5 +1,8 @@
 .header {
 	border-block-end: 0.125rem solid var(--color-grey-20);
+	&--bg {
+		background: url("../img/hero.jpg") 0 0 / cover;
+	}
 	&__container {
 		position: relative;
 		padding-block: 0.625rem; /* 10/16 */

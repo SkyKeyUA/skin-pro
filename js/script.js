@@ -30,3 +30,35 @@ function documentActions(e) {
     }
   }
 }
+const username = document.getElementById('username');
+const password = document.getElementById('password');
+
+if (username) {
+  username.addEventListener('change', (e) => {
+    const ok = username.validity.valid && username.value.trim() !== '';
+    username.classList.toggle('is-invalid', !ok);
+    username.classList.toggle('is-valid', ok);
+
+    const label = document.querySelector('label[for="username"]') || username.labels?.[0];
+    if (label) label.classList.toggle('d-none', !ok);
+
+    const form = e.target.form;
+    const btn = form?.querySelector('button[type="submit"]');
+    if (btn) btn.disabled = !form.checkValidity();
+  });
+}
+
+if (password) {
+  password.addEventListener('change', (e) => {
+    const ok = password.value.trim() !== '';
+    password.classList.toggle('is-invalid', !ok);
+    password.classList.toggle('is-valid', ok);
+
+    const label = document.querySelector('label[for="password"]') || password.labels?.[0];
+    if (label) label.classList.toggle('d-none', !ok);
+
+    const form = e.target.form;
+    const btn = form?.querySelector('button[type="submit"]');
+    if (btn) btn.disabled = !form.checkValidity();
+  });
+}
